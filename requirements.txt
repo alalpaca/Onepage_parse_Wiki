@@ -1,0 +1,17 @@
+# One Page Parse - Dependencies
+# 用于 PPT/Word 文档的结构化解析管线
+
+# 文档解析（含 MinerU 解析器）
+raganything>=0.1.0
+
+# 进度条
+tqdm>=4.66.0
+
+# PDF 超链接提取
+pymupdf>=1.24.0
+
+# PPT/Word → PDF 转换（Windows COM 自动化，需本机安装 Office）
+comtypes>=1.4.0
+
+# 环境变量加载
+python-dotenv>=1.0.0

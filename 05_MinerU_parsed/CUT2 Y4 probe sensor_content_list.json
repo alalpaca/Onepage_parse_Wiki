@@ -1,0 +1,344 @@
+[
+    {
+        "type": "text",
+        "text": "#",
+        "text_level": 1,
+        "bbox": [
+            75,
+            112,
+            172,
+            883
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "CUT2 Y4 probe sensor 报警",
+        "bbox": [
+            281,
+            366,
+            612,
+            407
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7207b8b76ea6aefe98033e70b5019dcdecb0685504ad70ec36b73baa65c24d8f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            748,
+            7,
+            988,
+            333
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e111595f41a83b1dc3f5a1876426bdaaf28099f07ca592b0bb0edfe543d2aedb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            750,
+            338,
+            991,
+            661
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3cb9cabc13029d9bbfb97dee9f8dadbd3058e896b954b33d0abdcd9b2e9e26c3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            750,
+            666,
+            991,
+            988
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "郑海涛",
+        "bbox": [
+            661,
+            762,
+            738,
+            801
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021/02/26N",
+        "bbox": [
+            594,
+            822,
+            738,
+            855
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "#",
+        "text_level": 1,
+        "bbox": [
+            75,
+            112,
+            170,
+            888
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Information Security",
+        "text_level": 1,
+        "bbox": [
+            250,
+            303,
+            580,
+            353
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This presentation contains Corning Restricted information and is intended solely for those with a need to know. It may not be distributed, in whole or part, in any form by any means, or by any person or organization without authorization from Corning Incorporated.",
+        "bbox": [
+            248,
+            405,
+            708,
+            646
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/ce2780686b66999a5b7fc76df773dc7f88878f76af8d93818a285e51c1e27e7d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            748,
+            0,
+            1000,
+            1000
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/56330f46e0785437b3f47867b1048d9200a94110bcf044031cd244202ea4408a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>线别</td><td>区域</td><td>问题简述(包含DT Loss,Field Loss)</td><td>Status</td><td>分类</td><td>改善方向</td></tr><tr><td>WH202</td><td>CUT</td><td>CUT2 Y4 probe sensor 报警</td><td>☐Open☐Close☐Monitor</td><td>☐DT / Loss☐ Project☐ Others</td><td>☐Temporary☐ Permanent</td></tr></table>",
+        "bbox": [
+            2,
+            22,
+            986,
+            159
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Situation Description: 2021-02-26N 21:20—22:18 (DT:58min)",
+        "text_level": 1,
+        "bbox": [
+            12,
+            170,
+            466,
+            203
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1,Y4 CUT Wheel Probe sensor Check alarm",
+        "bbox": [
+            12,
+            222,
+            302,
+            248
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/588e7d736ad8cc193b64d650ce7b0d5c2761c139fbf20fdab058fc7ce548a99f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            125,
+            368,
+            366,
+            611
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Actions: 艾帅 徐盼 郑海涛 朱天雷",
+        "text_level": 1,
+        "bbox": [
+            506,
+            170,
+            841,
+            201
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "1. 自动跑片时，因报警Y4 CUT Wheel Probe sensor Check alarm，OP对切割刀GAP进行测量，切割刀下压时将Polish pad顶破。",
+            "2,查看HMI报警，显示Y4伺服报警，HMI上可复位掉。",
+            "3,打开电柜查看驱动器，驱动器无报警。",
+            "4,LTT后进入工位，检查发现sensor屏幕无数值显示，屏幕显示一条横线，点击显示器上按钮，无任何变化。",
+            "5,上下拨动sensor探头活动无异常，但屏幕显示无变化，检查sensor探头线路无破损，无过度弯折。",
+            "6,打开盖板检查sensor各PIN头无松动，将电源断开，等待5S后，重新插上，屏幕显示正常，手动拨动探头，屏幕数值有变化，数值显示正常。",
+            "7,现场跟踪10min，跑片正常。"
+        ],
+        "bbox": [
+            506,
+            222,
+            973,
+            468
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/598d6786d4f90dbe6f4206ce4b485220adbaca3b67edda29d07949753fc10a00.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            502,
+            487,
+            680,
+            631
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/292c3b0960f3b05f7fae68f50dafe3bbfe1200ee8fa14a1215d3a69f673e7bd3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            725,
+            488,
+            901,
+            631
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Hypothesis /Root cause analysis:",
+        "text_level": 1,
+        "bbox": [
+            13,
+            659,
+            326,
+            690
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.Probesensor探头与sensor显示器通讯异常",
+        "bbox": [
+            13,
+            712,
+            319,
+            738
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Follow up:",
+        "text_level": 1,
+        "bbox": [
+            506,
+            659,
+            606,
+            690
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1. 继续跟进查找Probe sensor异常报警原因——谢欣欣",
+        "bbox": [
+            506,
+            714,
+            925,
+            744
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "CORNING",
+        "bbox": [
+            22,
+            955,
+            129,
+            983
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "Display Technologies",
+        "bbox": [
+            152,
+            959,
+            301,
+            983
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "Corning Restricted - Controlled content (R2)",
+        "bbox": [
+            637,
+            955,
+            911,
+            979
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            963,
+            959,
+            975,
+            981
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "CORNING",
+        "text_level": 1,
+        "bbox": [
+            206,
+            435,
+            788,
+            566
+        ],
+        "page_idx": 3
+    }
+]

@@ -1,0 +1,35 @@
+{
+  "source_file": "CG ULDCV电机传动皮带断裂issue report.pptx",
+  "title": "WH202 CG STA#1 ULD CV电机传动皮带断裂issue report",
+  "author": "D",
+  "date": "2021/09/26",
+  "metadata": {
+    "line": "WH202",
+    "area": "CG STA#1 ULD_CV",
+    "problem_summary": "WH202 CG STA#1 ULD CV电机传动皮带断裂issue report",
+    "status": "Close",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "1. 针对L202刮伤 X:1745-1755 Y:不固定 在机床外部观察发现Unload C/V的驱动皮带有跑偏，进入机台后发现电机DRIVING BELT已断裂导致皮带跑偏",
+  "actions": "郑海涛 张冬\n针对L202刮伤 X:1745-1755 Y:不固定 在机床外部观察发现Unload C/V的驱动皮带有跑偏\n1.通知OP机台打手动，\n2.使用MPG模式移动玻璃\n3.LTT后进入设备，检查发现电机DRIVING BELT断裂导致皮带跑偏 \n4.准备备件，将电机外盖拆除，拆除联轴器，松开电机固定螺丝； \n6.将新的DRIVING BELT安装完后，调整皮带张紧力，紧固电机固定螺丝； \n7.恢复电机外盖固定螺丝，使用玻璃胶做外盖防水，外盖缝隙处张贴铝箔胶带； \n8.检查工具是否缺失，整理现场5S \n9.解除LTT，恢复自动，试投10片，刮伤消失。",
+  "root_cause": "电机传动皮带张紧力过大导致皮带断裂",
+  "follow_up": "1.制作PM计划对所有驱动皮带张力全检——孙兆齐",
+  "images": [
+    {
+      "filename": "CG ULDCV电机传动皮带断裂issue report_img_00.png",
+      "path": "images\\CG ULDCV电机传动皮带断裂issue report_img_00.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "CG ULDCV电机传动皮带断裂issue report_img_01.png",
+      "path": "images\\CG ULDCV电机传动皮带断裂issue report_img_01.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "CG ULDCV电机传动皮带断裂issue report_img_02.png",
+      "path": "images\\CG ULDCV电机传动皮带断裂issue report_img_02.png",
+      "content_type": "image/png"
+    }
+  ]
+}

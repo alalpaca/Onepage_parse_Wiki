@@ -1,0 +1,40 @@
+{
+  "source_file": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report.pptx",
+  "title": "",
+  "author": "",
+  "date": "",
+  "metadata": {
+    "line": "L203",
+    "area": "CG",
+    "problem_summary": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report",
+    "status": "Close",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "203正常跑线时，R24过载报警，OP做LVDT发现R22研磨量为0,R24研磨量为:0.07,将R24退0.02，无改善，停机要求对R24进行检查\nR24过载报警\n玻璃研磨时R24过载",
+  "actions": "朱博能   袁春生\n07：36—08：20\n1.L203 正常跑线时，R24过载报警。---NG朱博能、袁春生\n2. 现场TBM, LOTO后进入机台。--- OK朱博能、袁春生\n3. 检查发现R24沟槽冷却水水管接头脱落。--- NG朱博能、袁春生\n4.将损坏的水管接头拆除，更换新的接头，打开冷却水，确认接头无异常。---OK朱博能、袁春生\n5. 现场5S，退出机台，解除LOTO，投片测试无异常---OK朱博能、袁春生",
+  "root_cause": "检查发现R24 沟槽冷却水水管接头脱落",
+  "follow_up": "对其他线体R轮沟槽冷却水水管接头横向展开排查—邢宏锋&FMA 2025.06.14",
+  "images": [
+    {
+      "filename": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_00.png",
+      "path": "images\\L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_00.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_01.png",
+      "path": "images\\L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_01.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_02.png",
+      "path": "images\\L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_02.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_03.png",
+      "path": "images\\L203 CG STA#2 R24沟槽冷却水水管接头脱落 Issue Report_img_03.png",
+      "content_type": "image/png"
+    }
+  ]
+}

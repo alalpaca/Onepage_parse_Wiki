@@ -1,0 +1,35 @@
+{
+  "source_file": "CG Stage2 EP24 Wheel Over Current Alarm Issue Report.pptx",
+  "title": "One Page_WH203_CG Stage2 EP24 Wheel Over Current Alarm Issue Report",
+  "author": "N",
+  "date": "2021/7/10",
+  "metadata": {
+    "line": "WH203",
+    "area": "CBW",
+    "problem_summary": "WH203 Cell Grinder  Stage2 EP24 Wheel Over Current Alarm Issue  Report",
+    "status": "Close",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "0:00-0:20  2021-7-11\n正常跑线时CG站HMI报警“EP24 Wheel Over Current Alarm ”，检查EP24-空载Wheel Load达到54.7%，研磨玻璃时Load达到92%。CV-R Chuck Close 6 Alarm Issue Report\nHF02 BTF CV-R Chuck Close 6 Alarm Issue Report",
+  "actions": "刘涛  叶改   袁春生\n检查CUT站切割的尺寸无异常，检查EP24空转时Load 54.7%，研磨玻璃时Load达到92%，HMI上报警“EP24 Wheel Over Current Alarm ”；\nLTT后进入设备，检查EP24钢丝绳无异常，检查轮子目视检查无异常；\n怀疑电机异常，已列入OPM list，暂时试投的玻璃Insp反馈质量无异常。",
+  "root_cause": "1.怀疑EP24电机异常。",
+  "follow_up": "1.利用OPM时间更换电机------谢欣欣",
+  "images": [
+    {
+      "filename": "CG Stage2 EP24 Wheel Over Current Alarm Issue Report_img_00.png",
+      "path": "images\\CG Stage2 EP24 Wheel Over Current Alarm Issue Report_img_00.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "CG Stage2 EP24 Wheel Over Current Alarm Issue Report_img_01.png",
+      "path": "images\\CG Stage2 EP24 Wheel Over Current Alarm Issue Report_img_01.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "CG Stage2 EP24 Wheel Over Current Alarm Issue Report_annotated.png",
+      "path": "images\\CG Stage2 EP24 Wheel Over Current Alarm Issue Report_annotated.png",
+      "description": "Situation Description 区域截图（含标注）"
+    }
+  ]
+}

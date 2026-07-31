@@ -1,0 +1,30 @@
+{
+  "source_file": "CUT2 Y4 probe sensor 报警.pptx",
+  "title": "郑海涛",
+  "author": "N",
+  "date": "2021/02/26",
+  "metadata": {
+    "line": "WH202",
+    "area": "CUT",
+    "problem_summary": "CUT2 Y4 probe sensor 报警",
+    "status": "Close",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "",
+  "actions": "艾帅   徐盼   郑海涛   朱天雷\n1,自动跑片时，因报警Y4 CUT Wheel Probe sensor  Check alarm，OP对切割刀GAP进行测量,切割刀下压时将Polish pad顶破。\n2,查看HMI报警，显示Y4伺服报警，HMI上可复位掉。\n3,打开电柜查看驱动器，驱动器无报警。\n4,LTT后进入工位，检查发现sensor屏幕无数值显示，屏幕显示一条横线，点击显示器上按钮，无任何变化。\n5,上下拨动sensor探头活动无异常，但屏幕显示无变化，检查sensor探头线路无破损，无过度弯折。\n6,打开盖板检查sensor各PIN头无松动，将电源断开，等待5S后，重新插上，屏幕显示正常，手动拨动探头，屏幕数值有变化，数值显示正常。\n7,现场跟踪10min，跑片正常。",
+  "root_cause": "1.Probe sensor探头与sensor显示器通讯异常",
+  "follow_up": "1.继续跟进查找Probe sensor异常报警原因———谢欣欣",
+  "images": [
+    {
+      "filename": "CUT2 Y4 probe sensor 报警_img_00.jpg",
+      "path": "images\\CUT2 Y4 probe sensor 报警_img_00.jpg",
+      "content_type": "image/jpeg"
+    },
+    {
+      "filename": "CUT2 Y4 probe sensor 报警_img_01.jpg",
+      "path": "images\\CUT2 Y4 probe sensor 报警_img_01.jpg",
+      "content_type": "image/jpeg"
+    }
+  ]
+}

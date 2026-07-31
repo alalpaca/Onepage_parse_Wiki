@@ -1,0 +1,35 @@
+{
+  "source_file": "One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report.pptx",
+  "title": "L201 STA#2报警 T23/T24Error Detect",
+  "author": "李昌海 何学文",
+  "date": "2021/05/1",
+  "metadata": {
+    "line": "WH201",
+    "area": "CG",
+    "problem_summary": "L201 STA#2报警 T23/T24Error Detect",
+    "status": "Open",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "1.L201 STA#2报警 T23/T24Error Detect\n2.T23 T24移动时位置不同步",
+  "actions": "李昌海  何学文\n1.现场查看HMI报警记录”T23/T24Error Detect” ，查看HMI T23 T24 Table位置不同步，查看伺服放大器无报警\n2.HMI上手动Table回原点失败，选择MPG模式移动Table T23报警”T23Error Detect” ，且报警无法复位\n3.咨询工程师Andy后断电后消除报警，在HMI上解联T23 T24,再次使用MPG（倍率10）移动T24，移动过程中突然停止，查看伺服放大器T24报警51.2，断电重启消除伺服放大器报警后再次使用MPG移动T24，伺服放大器仍然报警过载\n4.联系工程师Andy，工程师尝试修改伺服参数，多次断电重启参数仍然无法写入\n5.再次尝试使用MPG移动T24,采用往负方向移动1圈再往正方向回半圈的方法移动T24至原点位置（移动过程中有异响），移动T23至原点位置，HMI设置T21 T22 T23 T24原点\n6.与倒班主任施勇、工程师Andy现场协商后决定单Table运行，bypass inside table，交接OP后起线，待有停机时间再排查故障",
+  "root_cause": "1.利用停机时间进一步排查移动T24异响和过载的原因",
+  "follow_up": "1.T24 T23同步运行，T24丝杆定位精度跑偏，且移动T24有异响报警过载，请排查原因——孙兆齐 谢欣欣\n2.准备丝杆备件——孙兆齐 谢欣欣",
+  "images": [
+    {
+      "filename": "One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_00.png",
+      "path": "images\\One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_00.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_01.png",
+      "path": "images\\One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_01.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_02.png",
+      "path": "images\\One Page _WH201 CG _0001 STA 2 报警 T23 T24Error Detect issue report_img_02.png",
+      "content_type": "image/png"
+    }
+  ]
+}

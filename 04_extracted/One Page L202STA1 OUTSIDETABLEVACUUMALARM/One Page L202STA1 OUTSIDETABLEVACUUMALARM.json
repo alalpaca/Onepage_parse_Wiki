@@ -1,0 +1,45 @@
+{
+  "source_file": "One Page L202STA1 OUTSIDETABLEVACUUMALARM.pptx",
+  "title": "One Page_WH202_ CG HMI报警“STA#1 OUTSIDE  TABLE VACUUM  ALARM” lssue report",
+  "author": "N",
+  "date": "2023/05/18",
+  "metadata": {
+    "line": "WH202",
+    "area": "CUT",
+    "problem_summary": "CG HMI报警“STA#1 OUTSIDE  TABLE VACUUM  ALARM” lssue report",
+    "status": "Close",
+    "category": "DT / Loss",
+    "direction": "□Temporary\n□ Permanent"
+  },
+  "situation_description": "2023/05/19               2:30-2:52   DT:22min",
+  "actions": "刘涛    叶改   宋文斌\n1. 手动将机台上的玻璃传走，LTT后进入设备； \n2. 检查OUT Table真空主气管无异常；——NG 刘涛  叶改  宋文斌\n3. 手动测试OUT Table 吸真空，发现弯头从中间断开漏气； ——NG 刘涛  叶改  宋文斌\n4.重新更换新的金属气管弯头后； 手动测试OUT Table 吸真空正常； ——OK刘涛  叶改  宋文斌\n5.解除LTT，将机台ready，正常跑线——OK刘涛  叶改  宋文斌\n6.设备正常运行无报警",
+  "root_cause": "1. 怀疑OUT Table真空主气管随着机构的UP/DOWN，导致弯头受力疲劳从中间断开漏气",
+  "follow_up": "1.利用OPM时间检查其它的Table真空主气管接头——蔡之化2023/5/30\n2.改善真空主气管的固定方式，避免弯头长期随着机构的UP/DOWN产生疲劳断裂——蔡之化2023/6/30",
+  "images": [
+    {
+      "filename": "One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_00.jpg",
+      "path": "images\\One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_00.jpg",
+      "content_type": "image/jpeg"
+    },
+    {
+      "filename": "One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_01.png",
+      "path": "images\\One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_01.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_02.png",
+      "path": "images\\One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_02.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_03.png",
+      "path": "images\\One Page L202STA1 OUTSIDETABLEVACUUMALARM_img_03.png",
+      "content_type": "image/png"
+    },
+    {
+      "filename": "One Page L202STA1 OUTSIDETABLEVACUUMALARM_annotated.png",
+      "path": "images\\One Page L202STA1 OUTSIDETABLEVACUUMALARM_annotated.png",
+      "description": "Situation Description 区域截图（含标注）"
+    }
+  ]
+}

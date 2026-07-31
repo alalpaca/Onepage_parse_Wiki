@@ -1,0 +1,19 @@
+{
+  "line": "WH202",
+  "area": "CUT",
+  "problem_summary": "CG HMI报警 “STA#1 OUTSIDE TABLE VACUUM ALARM” Issue report",
+  "status": "Open",
+  "category": "DT Loss",
+  "direction": null,
+  "situation_description": "Situation Description: 2023/05/19 2:30-2:52 DT:22min\n2:41 L202 CG 正常生产时HMI报警 “STA#1 OUTSIDE TABLE VACUUM ALARM”，查看发现OUT Table真空主管弯头处漏气；",
+  "actions": "Actions: 刘涛 叶权 宋文斌\n1. 手动将机台上的玻璃转走，LTT后进入设备；\n2. 检查OUT Table真空主管无异常； NG刘涛 叶权 宋文斌\n3. 手动测试OUT Table 吸真空，发现弯头处中间断开漏气； NG刘涛 叶权 宋文斌\n4. 重新更换新的金属气管弯头后；手动测试OUT Table 吸真空正常； OK刘涛 叶权 宋文斌\n5. 联系LTT，待机台ready，正常跑线； OK刘涛 叶权 宋文斌\n6. 设备正常运行无报警",
+  "root_cause": "Hypothesis /Root cause analysis:\n1. 怀疑OUT Table真空主管弯头处金属管材机构的UP/DOWN，导致弯头受力疲劳从中间断开漏气",
+  "follow_up": "Follow up:\n1. 利用OPM时间检查其它OUT Table真空主管接头，老化2023/5/30\n2. 改善真空主管的固定方式，避免弯头长期随着机构的UP/DOWN产生疲劳断裂 ----蔡之仁2023/6/30",
+  "date": "2023/05/19",
+  "author": "刘涛 叶权 宋文斌",
+  "image_descriptions": [
+    "左下大图：OUT Table真空主管/气管区域，金属台面上有一段管路，红圈标出疑似弯头/接头处断开或漏气位置。",
+    "右侧上方小图：手持白色弯头接头部件（改善前塑料弯头，易老化）。",
+    "右侧下方小图：更换后的金属弯头接头安装在管路上（改善后为铝制金属弯头）。"
+  ]
+}

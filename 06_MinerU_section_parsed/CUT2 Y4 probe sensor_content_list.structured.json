@@ -1,0 +1,195 @@
+{
+  "pages": [
+    {
+      "page_idx": 2,
+      "layout": {
+        "x_split": 486.0,
+        "y_split": 659,
+        "summary_y_max": 170
+      },
+      "sections": {
+        "summary": {
+          "header": "Summary",
+          "content": [
+            {
+              "type": "table",
+              "html": "<table><tr><td>线别</td><td>区域</td><td>问题简述(包含DT Loss,Field Loss)</td><td>Status</td><td>分类</td><td>改善方向</td></tr><tr><td>WH202</td><td>CUT</td><td>CUT2 Y4 probe sensor 报警</td><td>☐Open☐Close☐Monitor</td><td>☐DT / Loss☐ Project☐ Others</td><td>☐Temporary☐ Permanent</td></tr></table>",
+              "img_path": "images/56330f46e0785437b3f47867b1048d9200a94110bcf044031cd244202ea4408a.jpg",
+              "caption": [],
+              "footnote": [],
+              "bbox": [
+                2,
+                22,
+                986,
+                159
+              ]
+            }
+          ]
+        },
+        "situation": {
+          "header": "Situation Description: 2021-02-26N 21:20—22:18 (DT:58min)",
+          "content": [
+            {
+              "type": "text",
+              "text": "1,Y4 CUT Wheel Probe sensor Check alarm",
+              "bbox": [
+                12,
+                222,
+                302,
+                248
+              ]
+            },
+            {
+              "type": "image",
+              "img_path": "images/588e7d736ad8cc193b64d650ce7b0d5c2761c139fbf20fdab058fc7ce548a99f.jpg",
+              "caption": [],
+              "footnote": [],
+              "bbox": [
+                125,
+                368,
+                366,
+                611
+              ]
+            }
+          ]
+        },
+        "actions": {
+          "header": "Actions: 艾帅 徐盼 郑海涛 朱天雷",
+          "content": [
+            {
+              "type": "list",
+              "sub_type": "text",
+              "items": [
+                "1. 自动跑片时，因报警Y4 CUT Wheel Probe sensor Check alarm，OP对切割刀GAP进行测量，切割刀下压时将Polish pad顶破。",
+                "2,查看HMI报警，显示Y4伺服报警，HMI上可复位掉。",
+                "3,打开电柜查看驱动器，驱动器无报警。",
+                "4,LTT后进入工位，检查发现sensor屏幕无数值显示，屏幕显示一条横线，点击显示器上按钮，无任何变化。",
+                "5,上下拨动sensor探头活动无异常，但屏幕显示无变化，检查sensor探头线路无破损，无过度弯折。",
+                "6,打开盖板检查sensor各PIN头无松动，将电源断开，等待5S后，重新插上，屏幕显示正常，手动拨动探头，屏幕数值有变化，数值显示正常。",
+                "7,现场跟踪10min，跑片正常。"
+              ],
+              "bbox": [
+                506,
+                222,
+                973,
+                468
+              ]
+            },
+            {
+              "type": "image",
+              "img_path": "images/598d6786d4f90dbe6f4206ce4b485220adbaca3b67edda29d07949753fc10a00.jpg",
+              "caption": [],
+              "footnote": [],
+              "bbox": [
+                502,
+                487,
+                680,
+                631
+              ]
+            },
+            {
+              "type": "image",
+              "img_path": "images/292c3b0960f3b05f7fae68f50dafe3bbfe1200ee8fa14a1215d3a69f673e7bd3.jpg",
+              "caption": [],
+              "footnote": [],
+              "bbox": [
+                725,
+                488,
+                901,
+                631
+              ]
+            }
+          ]
+        },
+        "hypothesis": {
+          "header": "Hypothesis /Root cause analysis:",
+          "content": [
+            {
+              "type": "text",
+              "text": "1.Probesensor探头与sensor显示器通讯异常",
+              "bbox": [
+                13,
+                712,
+                319,
+                738
+              ]
+            }
+          ]
+        },
+        "followup": {
+          "header": "Follow up:",
+          "content": [
+            {
+              "type": "text",
+              "text": "1. 继续跟进查找Probe sensor异常报警原因——谢欣欣",
+              "bbox": [
+                506,
+                714,
+                925,
+                744
+              ]
+            }
+          ]
+        }
+      },
+      "page_meta": [
+        {
+          "type": "footer",
+          "raw": {
+            "type": "footer",
+            "text": "CORNING",
+            "bbox": [
+              22,
+              955,
+              129,
+              983
+            ],
+            "page_idx": 2
+          }
+        },
+        {
+          "type": "footer",
+          "raw": {
+            "type": "footer",
+            "text": "Display Technologies",
+            "bbox": [
+              152,
+              959,
+              301,
+              983
+            ],
+            "page_idx": 2
+          }
+        },
+        {
+          "type": "footer",
+          "raw": {
+            "type": "footer",
+            "text": "Corning Restricted - Controlled content (R2)",
+            "bbox": [
+              637,
+              955,
+              911,
+              979
+            ],
+            "page_idx": 2
+          }
+        },
+        {
+          "type": "page_number",
+          "raw": {
+            "type": "page_number",
+            "text": "3",
+            "bbox": [
+              963,
+              959,
+              975,
+              981
+            ],
+            "page_idx": 2
+          }
+        }
+      ]
+    }
+  ]
+}
